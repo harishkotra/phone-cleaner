@@ -1,4 +1,5 @@
 {
+  "license": "SEE LICENSE IN LICENSE",
   "name": "phone-cleaner",
   "version": "0.1.0",
   "description": "Browse, preview, and clean up WhatsApp media from Android phone via ADB",
